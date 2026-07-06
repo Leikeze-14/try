@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toybox Lane — A Toy Catalog Worth Wandering</title>
+<meta name="description" content="Browse building sets, dolls, action figures, plush toys and more at Toybox Lane — a friendly online toy catalog.">
+
+<link rel="icon" href="images/hero-illustration.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========================= Navbar ========================= -->
+<nav class="navbar navbar-expand-lg tl-navbar fixed-top">
+  <div class="container">
+    <a class="navbar-brand tl-brand" href="index.html">
+      <span class="brand-mark"><i class="bi bi-stars"></i></span>
+      Toybox<span class="accent">Lane</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Toggle navigation">
+      <i class="bi bi-list fs-2"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Catalog</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html?category=Building%20Sets">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#aboutSection">About</a></li>
+      </ul>
+      <form class="d-flex tl-search-form" role="search">
+        <input type="search" class="form-control" placeholder="Search toys..." aria-label="Search toys" name="q">
+        <button class="btn" type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- ========================= Hero ========================= -->
+<header class="tl-hero">
+  <span class="blob-bg blob-1"></span>
+  <span class="blob-bg blob-2"></span>
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6 tl-hero-content">
+        <span class="section-eyebrow">Est. for curious kids everywhere</span>
+        <h1>Toys that turn <span class="wiggle">ordinary</span> afternoons into adventures.</h1>
+        <p class="lead">Browse our full catalog of building sets, action figures, dolls, and outdoor gear — a friendly online brochure, no checkout lines, no fuss. Just toys worth dreaming about.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="catalog.html" class="btn btn-tl-primary">Browse the Catalog <i class="bi bi-arrow-right ms-1"></i></a>
+          <a href="#newArrivals" class="btn btn-tl-outline">See New Arrivals</a>
+        </div>
+        <div class="tl-hero-stats">
+          <div><div class="stat-num">16+</div><div class="stat-label">Toys Cataloged</div></div>
+          <div><div class="stat-num">8</div><div class="stat-label">Categories</div></div>
+          <div><div class="stat-num">6</div><div class="stat-label">Trusted Brands</div></div>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <div class="tl-hero-image">
+          <img src="images/hero-illustration.svg" alt="Illustration of building blocks, a rocket, and a balloon">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ========================= Featured Toys ========================= -->
+<section class="tl-section">
+  <div class="container">
+    <div class="tl-section-header">
+      <div>
+        <span class="section-eyebrow">Staff picks</span>
+        <h2>Featured Toys</h2>
+        <p>The favorites our team can't stop recommending this month.</p>
+      </div>
+      <a href="catalog.html" class="btn btn-tl-outline">View Full Catalog</a>
+    </div>
+    <div class="row g-4" id="featuredToys">
+      <div class="col-12 text-center text-muted py-5">Loading featured toys…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= Categories ========================= -->
+<section class="tl-section" style="background:var(--cream-dim);">
+  <div class="container">
+    <div class="tl-section-header">
+      <div>
+        <span class="section-eyebrow">Find your favorite aisle</span>
+        <h2>Shop by Category</h2>
+        <p>Every toy in the catalog, sorted the way a real toy store shelf would be.</p>
+      </div>
+    </div>
+    <div class="row g-3 g-md-4" id="categoryGrid">
+      <div class="col-12 text-center text-muted py-5">Loading categories…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= New Arrivals ========================= -->
+<section class="tl-section" id="newArrivals">
+  <div class="container">
+    <div class="tl-section-header">
+      <div>
+        <span class="section-eyebrow">Fresh on the shelf</span>
+        <h2>New Arrivals</h2>
+        <p>The newest additions to the Toybox Lane catalog.</p>
+      </div>
+      <a href="catalog.html?sort=newest" class="btn btn-tl-outline">See All New</a>
+    </div>
+    <div class="row g-4" id="newArrivalsToys">
+      <div class="col-12 text-center text-muted py-5">Loading new arrivals…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= About / Trust strip ========================= -->
+<section class="tl-section" id="aboutSection" style="background:var(--ink); color:var(--cream);">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <i class="bi bi-award fs-1" style="color:var(--marigold);"></i>
+        <h5 class="mt-3" style="color:var(--cream);">Hand-picked catalog</h5>
+        <p class="mb-0" style="color:rgba(255,248,238,0.7);">Every toy is reviewed by our team before it earns a shelf spot.</p>
+      </div>
+      <div class="col-md-4">
+        <i class="bi bi-shield-check fs-1" style="color:var(--sky);"></i>
+        <h5 class="mt-3" style="color:var(--cream);">Age-appropriate info</h5>
+        <p class="mb-0" style="color:rgba(255,248,238,0.7);">Clear age recommendations on every listing, so you always know what fits.</p>
+      </div>
+      <div class="col-md-4">
+        <i class="bi bi-emoji-heart-eyes fs-1" style="color:var(--cherry);"></i>
+        <h5 class="mt-3" style="color:var(--cream);">Made for browsing</h5>
+        <p class="mb-0" style="color:rgba(255,248,238,0.7);">This is a catalog, not a checkout — just visit your favorite local or online toy shop to buy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= Footer ========================= -->
+<footer class="tl-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="tl-brand mb-3"><span class="brand-mark"><i class="bi bi-stars"></i></span>Toybox<span class="accent">Lane</span></div>
+        <p>A friendly online catalog for browsing toys by category, brand, and age. No accounts, no checkout — just toys worth discovering.</p>
+        <div class="mt-3">
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5>Explore</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html">Home</a></li>
+          <li class="mb-2"><a href="catalog.html">Full Catalog</a></li>
+          <li class="mb-2"><a href="index.html#newArrivals">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5>Categories</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="catalog.html?category=Building%20Sets">Building Sets</a></li>
+          <li class="mb-2"><a href="catalog.html?category=Dolls">Dolls</a></li>
+          <li class="mb-2"><a href="catalog.html?category=Vehicles">Vehicles</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5>Visit Us</h5>
+        <p><i class="bi bi-geo-alt me-2"></i>123 Wonder Way, Storyville</p>
+        <p><i class="bi bi-envelope me-2"></i>hello@toyboxlane.example</p>
+      </div>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between flex-wrap gap-2">
+      <p class="mb-0 small">&copy; <span class="tl-year"></span> Toybox Lane. This is a demo brochure site — no purchases are made here.</p>
+      <a href="admin.html" class="footer-admin-link">Staff Access</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

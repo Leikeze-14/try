@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE1B3"/>
+      <stop offset="100%" stop-color="#FFD1D9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="300" cy="300" r="280" fill="url(#hbg)"/>
+  <!-- building blocks stack -->
+  <g>
+    <rect x="150" y="330" width="110" height="100" rx="18" fill="#FF4B5C" stroke="#1B1F3B" stroke-width="6"/>
+    <circle cx="180" cy="345" r="12" fill="#1B1F3B" opacity="0.2"/>
+    <circle cx="230" cy="345" r="12" fill="#1B1F3B" opacity="0.2"/>
+    <rect x="270" y="360" width="110" height="100" rx="18" fill="#2EC4F1" stroke="#1B1F3B" stroke-width="6"/>
+    <circle cx="300" cy="375" r="12" fill="#1B1F3B" opacity="0.2"/>
+    <circle cx="350" cy="375" r="12" fill="#1B1F3B" opacity="0.2"/>
+    <rect x="200" y="240" width="110" height="100" rx="18" fill="#FFC145" stroke="#1B1F3B" stroke-width="6"/>
+    <circle cx="230" cy="255" r="12" fill="#1B1F3B" opacity="0.2"/>
+    <circle cx="280" cy="255" r="12" fill="#1B1F3B" opacity="0.2"/>
+  </g>
+  <!-- rocket -->
+  <g transform="translate(360,120) rotate(20)">
+    <path d="M0 0 C 30 20 30 90 0 120 C -30 90 -30 20 0 0 Z" fill="#3DDC84" stroke="#1B1F3B" stroke-width="5"/>
+    <circle cx="0" cy="45" r="14" fill="#FFF8EE" stroke="#1B1F3B" stroke-width="4"/>
+    <path d="M-20 90 L-40 130 L-5 110 Z" fill="#FF4B5C" stroke="#1B1F3B" stroke-width="4"/>
+    <path d="M20 90 L40 130 L5 110 Z" fill="#FF4B5C" stroke="#1B1F3B" stroke-width="4"/>
+  </g>
+  <!-- balloon / ball -->
+  <circle cx="130" cy="160" r="45" fill="#FFC145" stroke="#1B1F3B" stroke-width="5"/>
+  <path d="M130 205 L130 240" stroke="#1B1F3B" stroke-width="3"/>
+  <!-- stars -->
+  <g fill="#1B1F3B" opacity="0.5">
+    <circle cx="480" cy="200" r="4"/>
+    <circle cx="500" cy="260" r="3"/>
+    <circle cx="90" cy="280" r="3"/>
+    <circle cx="450" cy="420" r="4"/>
+  </g>
+</svg>
